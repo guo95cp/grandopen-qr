@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#B5F800" />
+
+  <!-- ===== 페이지 기본 정보 (검색/공유 문구는 여기서 수정) ===== -->
+  <title>영칼로리포케 원주 무실점 GRAND OPEN | 3일간 50% OFF</title>
+  <meta name="description" content="영칼로리포케 원주 무실점 오픈 기념! 3일간 매일 지정 포케 20그릇 한정 50% 할인." />
+
+  <!-- ===== Open Graph (카카오톡·SNS 공유 썸네일) =====
+       ※ og:url / og:image 는 반드시 실제 배포 주소(절대경로)로 적어야 썸네일이 보입니다. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="영칼로리포케 YOUNGKCAL POKE" />
+  <meta property="og:title" content="영칼로리포케 원주 무실점 GRAND OPEN · 3일간 50% OFF" />
+  <meta property="og:description" content="오직 3일간, 매일 20그릇 한정! 지정 포케를 반값에 만나보세요." />
+  <meta property="og:url" content="https://guo95cp.github.io/grandopen-qr/wonju/" />
+  <meta property="og:image" content="https://guo95cp.github.io/grandopen-qr/wonju/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- 등장 모션 깜빡임 방지 (JS 동작 시에만 모션 적용) -->
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preload" href="images/day01-chicken.png" as="image" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="page" id="top">
+
+    <!-- =========================================================
+         SECTION 01 — 메인 히어로
+         ========================================================= -->
+    <header class="hero" aria-labelledby="hero-title">
+      <!-- 상단 바: 로고 + 매장 표기 -->
+      <div class="hero__bar">
+        <img class="hero__logo" src="images/logo.png" alt="YOUNGKCAL 영칼로리포케" width="343" height="45" />
+        <p class="hero__store">WONJU<br />MUSIL</p>
+      </div>
+
+      <p class="hero__eyebrow">영칼로리포케 & 샐러드 · 원주 무실점 오픈 기념</p>
+
+      <!-- 메인 타이틀: 글자별 등장 애니메이션 (script.js 에서 글자 분리) -->
+      <h1 class="hero__title" id="hero-title">
+        <span class="split">GRAND</span>
+        <span class="split">OPEN!</span>
+      </h1>
+
+      <!-- 메인 할인 문구: 50%를 페이지에서 가장 크게 -->
+      <div class="hero__deal">
+        <p class="hero__days"><span>3</span>DAYS</p>
+        <p class="hero__percent" aria-label="50% 할인">
+          <span class="hero__num">50</span><span class="hero__unit">%<em>OFF</em></span>
+        </p>
+
+        <!-- 메인 비주얼 포케 (DAY 01 메뉴) -->
+        <img class="hero__bowl" src="images/day01-chicken.png" alt="" aria-hidden="true" width="860" height="860" />
+
+        <!-- 스티커 그래픽 -->
+        <span class="sticker sticker--round bounce"><span>매일<br /><b>20</b>그릇<br />한정</span></span>
+        <span class="sticker sticker--tag">오픈 반값 할인!</span>
+      </div>
+
+      <p class="hero__highlight">오직 3일간, 매일 20그릇 한정!</p>
+      <p class="hero__lead">건강하고 맛있는 한 끼,<br />이제 원주 무실에서 만나보세요.</p>
+
+      <a class="hero__scroll" href="#menu" aria-label="이벤트 메뉴 보기">SCROLL<span aria-hidden="true">↓</span></a>
+    </header>
+
+    <!-- 흐르는 띠 (텍스트 수정 시 두 묶음 모두 같은 문구로) -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>GRAND OPEN · 3 DAYS 50% OFF · 매일 20그릇 한정 · WONJU MUSIL · </span>
+        <span>GRAND OPEN · 3 DAYS 50% OFF · 매일 20그릇 한정 · WONJU MUSIL · </span>
+      </div>
+    </div>
+
+    <main>
+      <!-- =========================================================
+           SECTION 02 — 이벤트 메뉴 소개
+           ========================================================= -->
+      <section class="menu" id="menu" aria-labelledby="menu-title">
+        <div class="menu__intro">
+          <p class="menu__en reveal">3 DAYS, 3 POKES.</p>
+          <h2 class="menu__title reveal" id="menu-title">3일간 매일 달라지는<br /><mark>반값 포케!</mark></h2>
+          <p class="menu__note reveal">하루 한 메뉴, 선착순 20그릇. 3일간 총 60그릇 한정.</p>
+        </div>
+
+        <!-- ---------- DAY 01 (배경: 화이트 / 사진 오른쪽) ---------- -->
+        <article class="day day--1" aria-labelledby="day1-name">
+          <div class="day__head reveal">
+            <p class="day__label">DAY<b>01</b></p>
+            <p class="day__when">오픈 1일차<br /><span>OPEN DAY</span></p>
+          </div>
+          <div class="day__visual reveal">
+            <span class="day__ghost" aria-hidden="true">01</span>
+            <img class="day__img" src="images/day01-chicken.png" alt="닭다리살 포케" width="860" height="860" loading="lazy" />
+            <span class="sticker sticker--off bounce"><span>50%<small>OFF</small></span></span>
+          </div>
+          <div class="day__info reveal">
+            <h3 class="day__name" id="day1-name">닭다리살 포케</h3>
+            <p class="day__price">
+              <del><span class="sr-only">정상가</span>11,900원</del>
+              <strong><span class="sr-only">할인가</span>5,950<small>원</small></strong>
+            </p>
+            <p class="day__limit">20그릇 한정</p>
+          </div>
+        </article>
+
+        <!-- ---------- DAY 02 (배경: 블루 / 사진 왼쪽) ---------- -->
+        <article class="day day--2" aria-labelledby="day2-name">
+          <div class="day__head reveal">
+            <p class="day__label">DAY<b>02</b></p>
+            <p class="day__when">오픈 2일차<br /><span>SECOND DAY</span></p>
+          </div>
+          <div class="day__visual reveal">
+            <span class="day__ghost" aria-hidden="true">02</span>
+            <img class="day__img" src="images/day02-duck.png" alt="오리훈제 포케" width="860" height="860" loading="lazy" />
+            <span class="sticker sticker--off bounce"><span>50%<small>OFF</small></span></span>
+          </div>
+          <div class="day__info reveal">
+            <h3 class="day__name" id="day2-name">오리훈제 포케</h3>
+            <p class="day__price">
+              <del><span class="sr-only">정상가</span>11,900원</del>
+              <strong><span class="sr-only">할인가</span>5,950<small>원</small></strong>
+            </p>
+            <p class="day__limit">20그릇 한정</p>
+          </div>
+        </article>
+
+        <!-- ---------- DAY 03 (배경: 블랙 / 사진 오른쪽) ---------- -->
+        <article class="day day--3" aria-labelledby="day3-name">
+          <div class="day__head reveal">
+            <p class="day__label">DAY<b>03</b></p>
+            <p class="day__when">오픈 3일차<br /><span>LAST DAY</span></p>
+          </div>
+          <div class="day__visual reveal">
+            <span class="day__ghost" aria-hidden="true">03</span>
+            <img class="day__img" src="images/day03-beef.png" alt="부채살 포케" width="860" height="860" loading="lazy" />
+            <span class="sticker sticker--off bounce"><span>50%<small>OFF</small></span></span>
+          </div>
+          <div class="day__info reveal">
+            <h3 class="day__name" id="day3-name">부채살 포케</h3>
+            <p class="day__price">
+              <del><span class="sr-only">정상가</span>13,900원</del>
+              <strong><span class="sr-only">할인가</span>6,950<small>원</small></strong>
+            </p>
+            <p class="day__limit">20그릇 한정</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- =========================================================
+           SECTION 03 — 브랜드 소개
+           ========================================================= -->
+      <section class="brand" aria-labelledby="brand-title">
+        <figure class="brand__photo reveal">
+          <img src="images/brand-keyvisual.jpg" alt="영칼로리포케 대표 메뉴" width="1000" height="750" loading="lazy" />
+        </figure>
+        <div class="brand__copy">
+          <p class="brand__en reveal">WE ARE YOUNG!</p>
+          <h2 class="brand__title reveal" id="brand-title">건강한 일상의<br />새로운 시작.</h2>
+          <p class="brand__text reveal">
+            프리미엄 무농약 채소로 가득 채운 한 끼.<br />
+            맛있고 든든한 웰니스를<br />
+            영칼로리포케 원주 무실점에서 만나보세요.
+          </p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           SECTION 04 — 매장 방문 유도
+           ※ 매장 정보는 아래 dd 텍스트를 직접 수정하세요.
+           ========================================================= -->
+      <section class="visit" id="visit" aria-labelledby="visit-title">
+        <h2 class="visit__title reveal" id="visit-title">SEE YOU<br />IN MUSIL!</h2>
+        <p class="visit__store reveal">영칼로리포케 원주 무실점</p>
+
+        <figure class="visit__photo reveal">
+          <img src="images/store.jpg" alt="영칼로리포케 매장 내부" width="900" height="1200" loading="lazy" />
+        </figure>
+
+        <dl class="visit__info reveal">
+          <div><dt>OPEN</dt><dd>2027. 01. 12 (화요일)</dd></div>
+          <div><dt>ADDRESS</dt><dd>강원특별자치도 강원 원주시 능라동길 84, 1층 영칼로리포케</dd></div>
+          <div><dt>HOURS</dt><dd>매일 10:00 – 21:00</dd></div>
+          <div><dt>CALL</dt><dd><a href="tel:010-0000-0000">010-0000-0000</a></dd></div>
+        </dl>
+
+        <div class="visit__actions reveal">
+          <!-- 네이버 지도 URL: href 값을 실제 매장 링크로 교체 -->
+          <a class="btn btn--lime js-map-link" href="https://naver.me/GP2brXmt" target="_blank" rel="noopener">네이버 지도에서 매장 보기</a>
+          <button class="btn btn--line js-share" type="button">이벤트 공유하기</button>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           SECTION 05 — 이벤트 유의사항
+           ========================================================= -->
+      <section class="notice" aria-labelledby="notice-title">
+        <h2 class="notice__title" id="notice-title">이벤트 유의사항</h2>
+        <ul class="notice__list">
+          <li>본 이벤트는 영칼로리포케 원주 무실점에서 진행됩니다.</li>
+          <li>오픈 당일부터 3일간 진행됩니다.</li>
+          <li>일차별 지정 메뉴에 한해 50% 할인이 적용됩니다.</li>
+          <li>일차별 20그릇 한정으로 진행됩니다.</li>
+          <li>한정 수량 소진 시 해당 일자의 이벤트가 종료됩니다.</li>
+        </ul>
+        <!-- <img class="notice__logo" src="images/logo.png" alt="YOUNGKCAL" width="343" height="45" loading="lazy" /> -->
+        <!-- <p class="notice__copy">© YOUNGKCAL POKE</p> -->
+      </section>
+    </main>
+
+    <!-- 하단 고정 CTA (지도 링크는 script.js 가 위 버튼과 자동으로 맞춰줍니다) -->
+    <div class="dock">
+      <a class="dock__btn js-map-link" href="https://naver.me/GP2brXmt" target="_blank" rel="noopener">
+        <span>매장 위치 보기</span><b>원주 무실점 →</b>
+      </a>
+    </div>
+
+    <!-- 링크 복사 안내 토스트 -->
+    <p class="toast" role="status" aria-live="polite"></p>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
