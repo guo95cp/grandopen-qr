@@ -19,8 +19,8 @@
   --gray: #6a6a6a;        /* 보조 텍스트 */
 
   /* 일차별 배경 (원하는 색으로 교체 가능) */
-  --day1-bg: var(--white);
-  --day2-bg: var(--blue);
+  --day1-bg: var(--black);
+  --day2-bg: var(--black);
   --day3-bg: var(--black);
 
   /* 폰트 */
@@ -84,7 +84,7 @@ mark { background: none; color: inherit; }
   aspect-ratio: 1;
   border-radius: 50%;
   background: var(--black);
-  color: var(--lime);
+  color: var(--white);
   font-size: calc(var(--u) * 3.3);
   letter-spacing: -0.02em;
   line-height: 1.15;
@@ -118,7 +118,7 @@ mark { background: none; color: inherit; }
    ============================================================= */
 .hero {
   position: relative;
-  background: var(--lime);
+  background: var(--white);
   padding: calc(var(--u) * 5) var(--gutter) calc(var(--u) * 14);
 }
 .hero__bar {
@@ -167,8 +167,8 @@ mark { background: none; color: inherit; }
   align-items: baseline;
   gap: .12em;
   padding: .18em .45em .12em;
-  background: var(--blue);
-  color: var(--white);
+  background: var(--lime);
+  color: var(--black);
   font-size: calc(var(--u) * 7);
   font-weight: 900;
   letter-spacing: .02em;
@@ -292,9 +292,9 @@ mark { background: none; color: inherit; }
   position: relative;
   padding: calc(var(--u) * 12) var(--gutter) calc(var(--u) * 16);
 }
-.day--1 { background: var(--day1-bg); border-top: 2px solid var(--black); }
-.day--2 { background: var(--day2-bg); color: var(--white); }
-.day--3 { background: var(--day3-bg); color: var(--white); }
+.day--1 { background: var(--day1-bg); color: var(--white); border-top: 2px solid var(--lime); }
+.day--2 { background: var(--day2-bg); color: var(--white); border-top: 2px solid var(--lime); }
+.day--3 { background: var(--day3-bg); color: var(--white); border-top: 2px solid var(--lime); }
 
 .day__head {
   display: flex;
@@ -409,10 +409,15 @@ mark { background: none; color: inherit; }
 .day--2 .day__price strong { color: var(--lime); }
 .day--2 .day__price del { opacity: .7; }
 
-/* DAY 03 — 블랙 배경 */
+/* DAY 01 · DAY 03 — 숫자/할인가 라임 포인트 */
+.day--1 .day__label b,
+.day--1 .day__price strong,
 .day--3 .day__label b,
 .day--3 .day__price strong { color: var(--lime); }
+.day--1 .day__ghost,
 .day--3 .day__ghost { color: var(--lime); opacity: .3; }
+.day--1 .day__price del,
+.day--3 .day__price del { opacity: .7; }
 
 /* =============================================================
    SECTION 03 — 브랜드 소개
@@ -424,7 +429,7 @@ mark { background: none; color: inherit; }
 .brand__en {
   display: inline-block;
   padding: .3em .6em .25em;
-  background: var(--blue);
+  background: var(--black);
   color: var(--white);
   font-size: calc(var(--u) * 3.4);
   font-weight: 800;

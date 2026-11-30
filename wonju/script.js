@@ -124,7 +124,7 @@ function showToast(msg) {
 /* ---------- 하단 고정 CTA: 블루·블랙 배경 섹션 위에서는 라임으로 반전 ---------- */
 function initDockInvert() {
   const dock = document.querySelector(".dock");
-  const darkSections = document.querySelectorAll(".day--2, .day--3, .visit");
+  const darkSections = document.querySelectorAll(".day, .visit");
   if (!dock || !("IntersectionObserver" in window)) return;
 
   const visible = new Set();
