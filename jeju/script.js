@@ -5,7 +5,7 @@
 /* ---------- 수정용 설정값 ---------- */
 const CONFIG = {
   // 네이버 지도 매장 링크 (여기만 바꾸면 페이지의 모든 지도 버튼에 적용)
-  naverMapUrl: "https://map.naver.com/", // ← 제주점 네이버 지도 링크로 교체
+  naverMapUrl: "https://naver.me/xXnVjv9O",
   // 공유 시 표시될 제목/문구
   shareTitle: "영칼로리포케 제주점 GRAND OPEN",
   shareText: "혼저옵서예! 오직 3일간, 매일 20그릇 한정 지정 포케 50% OFF 🍊",
@@ -42,8 +42,10 @@ function splitTitle() {
   if (title) title.setAttribute("aria-label", "GRAND OPEN!");
 }
 
-/* ---------- 지도 링크 일괄 적용 ---------- */
+/* ---------- 지도 링크 일괄 적용 ----------
+   CONFIG.naverMapUrl 이 비어 있으면 index.html 에 적힌 href 를 그대로 사용 */
 function setMapLinks() {
+  if (!CONFIG.naverMapUrl) return;
   document.querySelectorAll(".js-map-link").forEach((a) => {
     a.href = CONFIG.naverMapUrl;
   });
